@@ -1,22 +1,24 @@
 //Beacon Sounds
 $rolloff misc/health            linear 56 300
-misc/health                     "sounds/Items/dshlthbc.ogg"
+misc/health                     "sounds/Items/dshlthbc.wav"
 $rolloff misc/health/medium     linear 56 300
-misc/health/medium              "sounds/Items/dshlthm.ogg"
+misc/health/medium              "sounds/Items/dshlthm.wav"
 $rolloff misc/health/large      linear 56 300
-misc/health/large               "sounds/Items/dshlthlg.ogg"
+misc/health/large               "sounds/Items/dshlthlg.wav"
 $rolloff misc/armor/small       linear 56 300
 misc/armor/small                "sounds/Items/dsarmsm.ogg"
 $rolloff misc/armor             linear 56 300
 misc/armor                      "sounds/Items/dsarmbc.ogg"
+$volume misc/armor    0.75
 $rolloff misc/armor/large       linear 56 300
 misc/armor/large                "sounds/Items/dsarmlg.ogg"
+$volume misc/armor/large    0.75
 
 //Pickup Sounds
 health/bonus                    "sounds/Items/dsbonus.wav"
 health/stim                     "sounds/Items/dsmdhlth.wav"
 health/medkit                   "sounds/Items/dshealth.wav"
-armor/bonus                     "sounds/Items/dsarmbon.wav"
+armor/bonus                     "sounds/Items/dsarmbon.ogg"
 armor/green                     "sounds/Items/dsarm1.ogg"
 armor/blue                      "sounds/Items/dsarm2.wav"
 
